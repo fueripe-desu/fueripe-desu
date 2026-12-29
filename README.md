@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>こんにちは！ I'm fueripe-desu</h1>
+  <h1>I'm fueripe-desu</h1>
   <h3>Part-time code wizard - I like breaking things down to see how they work - then rebuilding them cleaner.</h3>
 
   <img src="https://komarev.com/ghpvc/?username=fueripe-desu&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
