@@ -18,11 +18,6 @@
 
 ### GitHub Stats
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=fueripe-desu&show_icons=true&locale=en&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs?username=fueripe-desu&layout=compact&locale=en&hide_border=true" alt="Top Languages" />
-</div>
-
 <br/>
 
 <div align="center">
