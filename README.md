@@ -9,10 +9,10 @@
 
 ### About Me
 
-- 🔨 Currently building *(a few side projects)*
+- 🔨 Currently building: *(a few side projects)*
 - 💻 Main stack: **C# (.NET)**, **TypeScript**, and **SvelteKit**
 - 📫 Contact: **fueripedesu2020@outlook.com**
-- ❤️ Powered by my loving girlfriend, clean code, and coffee*
+- ❤️ Powered by my loving girlfriend, clean code, and coffee
 
 ---
 
